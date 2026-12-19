@@ -12,7 +12,7 @@ This folder is its own git repo (`origin` = `https://github.com/TienDatPham/germ
 
 ## Skills (defined in `../.claude/skills/`)
 - `/flashcard --latest|-l`, `--all|-a`, `--random|-r [X]`: flashcard pages (`<ddmmyy>.html`, `all.html`, `random.html`) from `new-words/worterbuch.md`; `/flashcard <table.md>` for any other table
-- `/newwords <word list.txt>`: appends new words as rows (with Timestamp dd.mm.yyyy) to `new-words/worterbuch.md` and sorts it alphabetically
+- `/neue-worter <word list.txt>`: appends new words as rows (with Timestamp dd.mm.yyyy) to `new-words/worterbuch.md` and sorts it alphabetically
 - `/ubung-erstellen --exercise <pdf> [--answer <pdf>]`
 
 ## Git
